@@ -3,7 +3,7 @@ import axios from "axios";
 import store, {setToken} from "../store";
 
 const apiClient = axios.create({
-    baseURL:"http://15.164.140.157:8000/api",
+    baseURL:"http://15.164.140.157:8080/api",
     headers:{
         "Content-Type" : "application/json",
     },
